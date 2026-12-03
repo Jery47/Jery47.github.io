@@ -4,11 +4,11 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Bro — Zimlets for Zimbra</title>
-  <meta name="description" content="Focused Zimlets for Zimbra 10 Classic. Currently shipping SignBro, a signature template manager.">
+  <meta name="description" content="Focused Zimlets for Zimbra 10 Classic. SignBro is available; BackupBro and WhatsBro are in development.">
   <meta name="theme-color" content="#ffffff">
   <meta property="og:type" content="website">
   <meta property="og:title" content="Bro — Zimlets for Zimbra">
-  <meta property="og:description" content="Focused Zimlets for Zimbra 10 Classic. Currently shipping SignBro, a signature template manager.">
+  <meta property="og:description" content="Focused Zimlets for Zimbra 10 Classic. SignBro is available; BackupBro and WhatsBro are in development.">
   <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
   <link rel="stylesheet" href="assets/style.css">
 </head>
@@ -41,7 +41,7 @@
           no surprises.
         </p>
         <div class="hero-meta">
-          <p class="status"><span class="status-dot" aria-hidden="true"></span>01 project released</p>
+          <p class="status"><span class="status-dot" aria-hidden="true"></span>01 available · 02 in development</p>
           <div class="hero-actions">
             <a class="btn btn-solid" href="#projects">Browse projects</a>
             <a class="btn btn-ghost" href="https://github.com/Jery47" target="_blank" rel="noopener">GitHub ↗</a>
@@ -50,86 +50,155 @@
       </div>
     </section>
 
-    <section class="section wrap" id="projects" aria-labelledby="projects-title">
-      <div class="section-head">
-        <p class="eyebrow">01 / Projects</p>
-        <h2 id="projects-title">Released &amp; maintained.</h2>
+    <section class="section wrap" id="projects" aria-label="Projects">
+      <p class="eyebrow">01 / Projects</p>
+
+      <div class="project-menu" role="tablist" aria-label="Select a project">
+        <button class="project-tab" id="tab-signbro" type="button" role="tab" aria-selected="true" aria-controls="panel-signbro">
+          <span class="project-tab-name">SignBro</span>
+          <span class="project-tab-status">Available</span>
+        </button>
+        <button class="project-tab" id="tab-backupbro" type="button" role="tab" aria-selected="false" aria-controls="panel-backupbro" tabindex="-1">
+          <span class="project-tab-name">BackupBro</span>
+          <span class="project-tab-status">In development</span>
+        </button>
+        <button class="project-tab" id="tab-whatsbro" type="button" role="tab" aria-selected="false" aria-controls="panel-whatsbro" tabindex="-1">
+          <span class="project-tab-name">WhatsBro</span>
+          <span class="project-tab-status">In development</span>
+        </button>
       </div>
 
-      <article class="project">
-        <div class="project-copy">
-          <div class="project-kicker">
-            <span class="tag">Zimbra 10 Classic</span>
+      <div class="project-panel" id="panel-signbro" role="tabpanel" aria-labelledby="tab-signbro" tabindex="0">
+        <article class="project">
+          <div class="project-copy">
+            <div class="project-kicker">
+              <span class="tag">Zimbra 10 Classic</span>
+            </div>
+
+            <h2 class="project-name">SignBro</h2>
+            <p class="project-tagline">Signature template manager for Zimbra.</p>
+
+            <p class="project-desc">
+              Users build reusable HTML signatures with account variables.
+              Administrators apply them to accounts, domains, COS or account
+              attributes — with validity dates and priority. SignBro installs a
+              dedicated native Zimbra signature, and falls back to client-side
+              insertion when native application is not possible.
+            </p>
+
+            <ul class="features">
+              <li>
+                <span class="feature-index">01</span>
+                <div>
+                  <strong>Visual &amp; HTML editor</strong>
+                  <p>WYSIWYG editing, raw HTML, logo upload and conditional blocks.</p>
+                </div>
+              </li>
+              <li>
+                <span class="feature-index">02</span>
+                <div>
+                  <strong>Policy engine</strong>
+                  <p>Target accounts, domains, COS or attributes with dates and priority.</p>
+                </div>
+              </li>
+              <li>
+                <span class="feature-index">03</span>
+                <div>
+                  <strong>Native application</strong>
+                  <p>A dedicated Zimbra signature, with a Classic client fallback.</p>
+                </div>
+              </li>
+              <li>
+                <span class="feature-index">04</span>
+                <div>
+                  <strong>Reapply on demand</strong>
+                  <p>Push the current template to every affected mailbox again.</p>
+                </div>
+              </li>
+              <li>
+                <span class="feature-index">05</span>
+                <div>
+                  <strong>Granular permissions</strong>
+                  <p>Per-user rights by exact email address, managed by admins.</p>
+                </div>
+              </li>
+              <li>
+                <span class="feature-index">06</span>
+                <div>
+                  <strong>Polar.sh licensing</strong>
+                  <p>Online validation, signed local state and a 7-day grace period.</p>
+                </div>
+              </li>
+            </ul>
+
+            <div class="project-actions">
+              <a class="btn btn-solid" href="https://raw.githubusercontent.com/Jery47/SignBro/main/signbro-1.6.5.tar.gz">Download</a>
+              <a class="btn btn-ghost" href="https://buy.polar.sh/polar_cl_4rResq2wRuKBSzKrdiO2TMGJ9cSmFHGAgW5IG0bpSdZ" target="_blank" rel="noopener">Start the trial ↗</a>
+              <a class="btn btn-ghost" href="https://github.com/Jery47/SignBro" target="_blank" rel="noopener">View source ↗</a>
+            </div>
           </div>
 
-          <h3 class="project-name">SignBro</h3>
-          <p class="project-tagline">Signature template manager for Zimbra.</p>
+          <figure class="project-media">
+            <img src="assets/signbro-signatures.png" alt="SignBro signature manager inside the Zimbra Classic web client" width="890" height="679" loading="lazy">
+            <figcaption>SignBro — My signatures, Zimbra Classic web client</figcaption>
+          </figure>
+        </article>
+      </div>
 
-          <p class="project-desc">
-            Users build reusable HTML signatures with account variables.
-            Administrators apply them to accounts, domains, COS or account
-            attributes — with validity dates and priority. SignBro installs a
-            dedicated native Zimbra signature, and falls back to client-side
-            insertion when native application is not possible.
-          </p>
+      <div class="project-panel" id="panel-backupbro" role="tabpanel" aria-labelledby="tab-backupbro" tabindex="0" hidden>
+        <article class="project">
+          <div class="project-copy">
+            <div class="project-kicker">
+              <span class="tag">In development</span>
+            </div>
 
-          <ul class="features">
-            <li>
-              <span class="feature-index">01</span>
-              <div>
-                <strong>Visual &amp; HTML editor</strong>
-                <p>WYSIWYG editing, raw HTML, logo upload and conditional blocks.</p>
-              </div>
-            </li>
-            <li>
-              <span class="feature-index">02</span>
-              <div>
-                <strong>Policy engine</strong>
-                <p>Target accounts, domains, COS or attributes with dates and priority.</p>
-              </div>
-            </li>
-            <li>
-              <span class="feature-index">03</span>
-              <div>
-                <strong>Native application</strong>
-                <p>A dedicated Zimbra signature, with a Classic client fallback.</p>
-              </div>
-            </li>
-            <li>
-              <span class="feature-index">04</span>
-              <div>
-                <strong>Reapply on demand</strong>
-                <p>Push the current template to every affected mailbox again.</p>
-              </div>
-            </li>
-            <li>
-              <span class="feature-index">05</span>
-              <div>
-                <strong>Granular permissions</strong>
-                <p>Per-user rights by exact email address, managed by admins.</p>
-              </div>
-            </li>
-            <li>
-              <span class="feature-index">06</span>
-              <div>
-                <strong>Polar.sh licensing</strong>
-                <p>Online validation, signed local state and a 7-day grace period.</p>
-              </div>
-            </li>
-          </ul>
+            <h2 class="project-name">BackupBro</h2>
+            <p class="project-tagline">Backup and restore for Zimbra.</p>
 
-          <div class="project-actions">
-            <a class="btn btn-solid" href="https://raw.githubusercontent.com/Jery47/SignBro/main/signbro-1.6.5.tar.gz">Download</a>
-            <a class="btn btn-ghost" href="https://buy.polar.sh/polar_cl_4rResq2wRuKBSzKrdiO2TMGJ9cSmFHGAgW5IG0bpSdZ" target="_blank" rel="noopener">Start the trial ↗</a>
-            <a class="btn btn-ghost" href="https://github.com/Jery47/SignBro" target="_blank" rel="noopener">View source ↗</a>
+            <p class="project-desc">
+              A dedicated backup and restore Zimlet for Zimbra 10 Classic.
+              The project is in development — release details will be
+              published here.
+            </p>
+
+            <div class="project-actions">
+              <a class="btn btn-ghost" href="https://github.com/Jery47" target="_blank" rel="noopener">Follow updates ↗</a>
+            </div>
           </div>
-        </div>
 
-        <figure class="project-media">
-          <img src="assets/signbro-signatures.png" alt="SignBro signature manager inside the Zimbra Classic web client" width="890" height="679" loading="lazy">
-          <figcaption>SignBro — My signatures, Zimbra Classic web client</figcaption>
-        </figure>
-      </article>
+          <div class="project-media project-media-placeholder" aria-hidden="true">
+            <span class="placeholder-index">02</span>
+            <span class="placeholder-label">Coming soon</span>
+          </div>
+        </article>
+      </div>
+
+      <div class="project-panel" id="panel-whatsbro" role="tabpanel" aria-labelledby="tab-whatsbro" tabindex="0" hidden>
+        <article class="project">
+          <div class="project-copy">
+            <div class="project-kicker">
+              <span class="tag">In development</span>
+            </div>
+
+            <h2 class="project-name">WhatsBro</h2>
+            <p class="project-tagline">WhatsApp messaging for Zimbra.</p>
+
+            <p class="project-desc">
+              A WhatsApp integration for Zimbra 10 Classic. The project is in
+              development — release details will be published here.
+            </p>
+
+            <div class="project-actions">
+              <a class="btn btn-ghost" href="https://github.com/Jery47" target="_blank" rel="noopener">Follow updates ↗</a>
+            </div>
+          </div>
+
+          <div class="project-media project-media-placeholder" aria-hidden="true">
+            <span class="placeholder-index">03</span>
+            <span class="placeholder-label">Coming soon</span>
+          </div>
+        </article>
+      </div>
     </section>
 
   </main>

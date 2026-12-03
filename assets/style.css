@@ -282,10 +282,6 @@ strong {
   border-top: 1px solid var(--line);
 }
 
-.section-head {
-  margin-bottom: clamp(40px, 6vw, 72px);
-}
-
 .eyebrow {
   margin: 0 0 18px;
   font-family: var(--mono);
@@ -295,14 +291,89 @@ strong {
   color: var(--muted);
 }
 
-.section-head h2 {
-  max-width: 20ch;
-  margin: 0;
-  font-size: clamp(2rem, 4.6vw, 3.4rem);
+/* ---------- Project menu ---------- */
+
+.project-menu {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  margin-bottom: clamp(36px, 5vw, 56px);
+  border-top: 1px solid var(--line);
+  border-bottom: 1px solid var(--line);
+}
+
+.project-tab {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 7px;
+  padding: 17px 20px 19px;
+  border: 0;
+  border-right: 1px solid var(--line);
+  background: transparent;
+  color: var(--fg);
+  font-family: var(--sans);
+  text-align: left;
+  cursor: pointer;
+  transition: background-color 0.16s ease;
+}
+
+.project-tab:last-child {
+  border-right: 0;
+}
+
+.project-tab::before {
+  content: "";
+  position: absolute;
+  top: -1px;
+  left: 0;
+  right: 0;
+  height: 2px;
+  background: transparent;
+  transition: background-color 0.16s ease;
+}
+
+.project-tab:hover,
+.project-tab[aria-selected="true"] {
+  background: var(--soft);
+}
+
+.project-tab[aria-selected="true"]::before {
+  background: var(--fg);
+}
+
+.project-tab-name {
+  font-size: clamp(1.15rem, 2.2vw, 1.5rem);
   font-weight: 650;
-  line-height: 1.02;
-  letter-spacing: -0.04em;
-  text-wrap: balance;
+  line-height: 1.1;
+  letter-spacing: -0.035em;
+  color: var(--muted);
+  transition: color 0.16s ease;
+}
+
+.project-tab:hover .project-tab-name,
+.project-tab[aria-selected="true"] .project-tab-name {
+  color: var(--fg);
+}
+
+.project-tab-status {
+  font-family: var(--mono);
+  font-size: 9px;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  color: var(--muted);
+}
+
+.project-tab[aria-selected="true"] .project-tab-status {
+  color: var(--fg);
+}
+
+.project-tab:focus-visible {
+  outline-offset: -3px;
+}
+
+.project-panel[hidden] {
+  display: none;
 }
 
 /* ---------- Project ---------- */
@@ -423,6 +494,33 @@ strong {
   color: var(--muted);
 }
 
+.project-media-placeholder {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+  min-height: clamp(300px, 38vw, 520px);
+  background: var(--soft);
+}
+
+.placeholder-index {
+  font-size: clamp(6rem, 13vw, 10rem);
+  font-weight: 650;
+  line-height: 0.8;
+  letter-spacing: -0.06em;
+  color: transparent;
+  -webkit-text-stroke: 1px #d2d2d2;
+}
+
+.placeholder-label {
+  font-family: var(--mono);
+  font-size: 9.5px;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  color: var(--muted);
+}
+
 /* ---------- Footer ---------- */
 
 .site-footer {
@@ -529,6 +627,33 @@ strong {
 
   .features {
     grid-template-columns: 1fr;
+  }
+
+  .project-menu {
+    grid-template-columns: 1fr;
+  }
+
+  .project-tab {
+    flex-direction: row;
+    align-items: baseline;
+    justify-content: space-between;
+    gap: 16px;
+    padding: 13px 16px;
+    border-right: 0;
+    border-bottom: 1px solid var(--line);
+  }
+
+  .project-tab:last-child {
+    border-bottom: 0;
+  }
+
+  .project-tab::before {
+    top: 0;
+    right: auto;
+    bottom: 0;
+    left: 0;
+    width: 2px;
+    height: auto;
   }
 
   .hero-meta {
