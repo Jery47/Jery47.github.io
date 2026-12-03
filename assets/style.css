@@ -332,11 +332,6 @@ strong {
   color: var(--muted);
 }
 
-.tag-version {
-  color: var(--fg);
-  border-color: var(--fg);
-}
-
 .project-name {
   margin: 0;
   font-size: clamp(2.6rem, 5.4vw, 4.6rem);
@@ -428,56 +423,6 @@ strong {
   color: var(--muted);
 }
 
-/* ---------- License ---------- */
-
-.license-panel {
-  display: grid;
-  grid-template-columns: minmax(0, 1fr) auto;
-  gap: clamp(28px, 5vw, 64px);
-  align-items: center;
-  padding: clamp(24px, 4vw, 40px);
-  border: 1px solid var(--fg);
-  border-radius: 2px;
-}
-
-.license-copy p {
-  max-width: 60ch;
-  margin: 0;
-  line-height: 1.65;
-  text-wrap: pretty;
-}
-
-.license-note {
-  margin-top: 14px !important;
-  font-family: var(--mono);
-  font-size: 10px;
-  letter-spacing: 0.08em;
-  text-transform: uppercase;
-  color: var(--muted);
-}
-
-.license-action {
-  min-width: 220px;
-  padding-left: clamp(28px, 5vw, 64px);
-  border-left: 1px solid var(--line);
-}
-
-.license-offer {
-  margin: 0;
-  font-size: 18px;
-  font-weight: 600;
-  letter-spacing: -0.02em;
-}
-
-.license-duration {
-  margin: 4px 0 18px;
-  font-family: var(--mono);
-  font-size: 10.5px;
-  letter-spacing: 0.06em;
-  text-transform: uppercase;
-  color: var(--muted);
-}
-
 /* ---------- Footer ---------- */
 
 .site-footer {
@@ -553,17 +498,6 @@ strong {
 
   .project-media {
     order: -1;
-  }
-
-  .license-panel {
-    grid-template-columns: 1fr;
-  }
-
-  .license-action {
-    padding-left: 0;
-    padding-top: 24px;
-    border-left: 0;
-    border-top: 1px solid var(--line);
   }
 
   .footer-inner {
