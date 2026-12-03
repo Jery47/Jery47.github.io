@@ -42,4 +42,4 @@ repository root or a project subpath.
 
 - Content: `index.html`
 - Colours, spacing and layout: `assets/style.css`
-- Copy button and footer year: `assets/app.js`
+- Footer year: `assets/app.js`
