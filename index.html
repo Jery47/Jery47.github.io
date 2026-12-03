@@ -1,0 +1,204 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Bro — Zimlets for Zimbra</title>
+  <meta name="description" content="Focused Zimlets for Zimbra 10 Classic. Currently shipping SignBro, a signature template manager.">
+  <meta name="theme-color" content="#ffffff">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Bro — Zimlets for Zimbra">
+  <meta property="og:description" content="Focused Zimlets for Zimbra 10 Classic. Currently shipping SignBro, a signature template manager.">
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="assets/style.css">
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <header class="site-header">
+    <div class="wrap header-inner">
+      <a class="wordmark" href="#top" aria-label="Bro — home">bro<span class="wordmark-dot">.</span></a>
+      <nav class="nav" aria-label="Primary">
+        <a href="#projects">Projects</a>
+        <a href="#install">Install</a>
+        <a href="#license">License</a>
+        <a class="nav-github" href="https://github.com/Jery47" target="_blank" rel="noopener">GitHub&nbsp;↗</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main">
+    <section class="hero wrap" id="top">
+      <div class="hero-rule" aria-hidden="true">
+        <span>Bro / Zimlet studio</span>
+        <span>Est. 2026</span>
+      </div>
+
+      <h1 class="hero-title">Zimlets for<br>Zimbra.</h1>
+
+      <div class="hero-bottom">
+        <p class="hero-lead">
+          Focused extensions for Zimbra 10 Classic. Each one solves a single
+          administrative problem properly — no clutter, no dependencies,
+          no surprises.
+        </p>
+        <div class="hero-meta">
+          <p class="status"><span class="status-dot" aria-hidden="true"></span>01 project released</p>
+          <div class="hero-actions">
+            <a class="btn btn-solid" href="#projects">Browse projects</a>
+            <a class="btn btn-ghost" href="https://github.com/Jery47" target="_blank" rel="noopener">GitHub ↗</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section wrap" id="projects" aria-labelledby="projects-title">
+      <div class="section-head">
+        <p class="eyebrow">01 / Projects</p>
+        <h2 id="projects-title">Released &amp; maintained.</h2>
+      </div>
+
+      <article class="project">
+        <div class="project-copy">
+          <div class="project-kicker">
+            <span class="tag">Zimbra 10 Classic</span>
+            <span class="tag tag-version">v1.6.5</span>
+          </div>
+
+          <h3 class="project-name">SignBro</h3>
+          <p class="project-tagline">Signature template manager for Zimbra.</p>
+
+          <p class="project-desc">
+            Users build reusable HTML signatures with account variables.
+            Administrators apply them to accounts, domains, COS or account
+            attributes — with validity dates and priority. SignBro installs a
+            dedicated native Zimbra signature, and falls back to client-side
+            insertion when native application is not possible.
+          </p>
+
+          <ul class="features">
+            <li>
+              <span class="feature-index">01</span>
+              <div>
+                <strong>Visual &amp; HTML editor</strong>
+                <p>WYSIWYG editing, raw HTML, logo upload and conditional blocks.</p>
+              </div>
+            </li>
+            <li>
+              <span class="feature-index">02</span>
+              <div>
+                <strong>Policy engine</strong>
+                <p>Target accounts, domains, COS or attributes with dates and priority.</p>
+              </div>
+            </li>
+            <li>
+              <span class="feature-index">03</span>
+              <div>
+                <strong>Native application</strong>
+                <p>A dedicated Zimbra signature, with a Classic client fallback.</p>
+              </div>
+            </li>
+            <li>
+              <span class="feature-index">04</span>
+              <div>
+                <strong>Reapply on demand</strong>
+                <p>Push the current template to every affected mailbox again.</p>
+              </div>
+            </li>
+            <li>
+              <span class="feature-index">05</span>
+              <div>
+                <strong>Granular permissions</strong>
+                <p>Per-user rights by exact email address, managed by admins.</p>
+              </div>
+            </li>
+            <li>
+              <span class="feature-index">06</span>
+              <div>
+                <strong>Polar.sh licensing</strong>
+                <p>Online validation, signed local state and a 7-day grace period.</p>
+              </div>
+            </li>
+          </ul>
+
+          <div class="project-actions">
+            <a class="btn btn-solid" href="https://raw.githubusercontent.com/Jery47/SignBro/main/signbro-1.6.5.tar.gz">Download v1.6.5</a>
+            <a class="btn btn-ghost" href="https://github.com/Jery47/SignBro" target="_blank" rel="noopener">View source ↗</a>
+          </div>
+        </div>
+
+        <figure class="project-media">
+          <img src="assets/signbro-signatures.png" alt="SignBro signature manager inside the Zimbra Classic web client" width="890" height="679" loading="lazy">
+          <figcaption>SignBro — My signatures, Zimbra Classic web client</figcaption>
+        </figure>
+      </article>
+    </section>
+
+    <section class="section wrap" id="install" aria-labelledby="install-title">
+      <div class="section-head">
+        <p class="eyebrow">02 / Install</p>
+        <h2 id="install-title">Four commands. Then restart.</h2>
+      </div>
+
+      <div class="code-block">
+        <div class="code-bar">
+          <span class="code-label">shell</span>
+          <button class="copy-btn" type="button" data-copy-target="install-code">Copy</button>
+        </div>
+        <pre id="install-code"><code>wget https://raw.githubusercontent.com/Jery47/SignBro/main/signbro-1.6.5.tar.gz -O /tmp/signbro-1.6.5.tar.gz
+tar -xzf /tmp/signbro-1.6.5.tar.gz -C /tmp
+chmod +x /tmp/signbro-1.6.5/install.sh
+sudo /tmp/signbro-1.6.5/install.sh
+
+su - zimbra -c "zmprov fc all"
+su - zimbra -c "zmmailboxdctl restart"</code></pre>
+      </div>
+
+      <p class="note">
+        Then enable the zimlets and assign them to a COS. Activate your license
+        under <strong>Admin › Tools and Migration › SignBro › License</strong>.
+      </p>
+    </section>
+
+    <section class="section wrap" id="license" aria-labelledby="license-title">
+      <div class="section-head">
+        <p class="eyebrow">03 / License</p>
+        <h2 id="license-title">Simple licensing, through Polar.</h2>
+      </div>
+
+      <div class="license-panel">
+        <div class="license-copy">
+          <p>
+            SignBro is sold and validated through Polar.sh. Activation happens
+            online from the admin console, with a signed local state that
+            survives upgrades. A 7-day grace period keeps signatures running
+            when the licence server is unreachable.
+          </p>
+          <p class="license-note">Merchant of record: Polar.sh.</p>
+        </div>
+        <div class="license-action">
+          <p class="license-offer">Try SignBro</p>
+          <p class="license-duration">7 days, no credit card.</p>
+          <a class="btn btn-solid" href="https://buy.polar.sh/polar_cl_4rResq2wRuKBSzKrdiO2TMGJ9cSmFHGAgW5IG0bpSdZ" target="_blank" rel="noopener">Start the trial ↗</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap footer-inner">
+      <div class="footer-brand">
+        <span class="wordmark">bro<span class="wordmark-dot">.</span></span>
+        <p>Independent Zimbra extensions.</p>
+      </div>
+      <div class="footer-links">
+        <a href="mailto:jery47_1@proton.me">jery47_1@proton.me</a>
+        <a href="https://github.com/Jery47" target="_blank" rel="noopener">GitHub ↗</a>
+      </div>
+      <p class="footer-copy">© <span id="year">2026</span> Jery47</p>
+    </div>
+  </footer>
+
+  <script src="assets/app.js"></script>
+</body>
+</html>
