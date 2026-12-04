@@ -157,26 +157,13 @@ strong {
 /* ---------- Hero ---------- */
 
 .hero {
-  padding-top: clamp(28px, 4vw, 48px);
+  padding-top: clamp(40px, 6vw, 72px);
   padding-bottom: clamp(48px, 6vw, 80px);
-}
-
-.hero-rule {
-  display: flex;
-  justify-content: space-between;
-  gap: 16px;
-  padding-bottom: 12px;
-  border-bottom: 1px solid var(--line);
-  font-family: var(--mono);
-  font-size: 10px;
-  letter-spacing: 0.12em;
-  text-transform: uppercase;
-  color: var(--muted);
 }
 
 .hero-title {
   max-width: 24ch;
-  margin: clamp(24px, 4vw, 48px) 0 0;
+  margin: 0;
   font-size: clamp(2.4rem, 5.2vw, 4.4rem);
   font-weight: 650;
   line-height: 1.02;
@@ -540,12 +527,6 @@ strong {
   gap: 32px;
   align-items: center;
   padding-block: 44px;
-}
-
-.footer-brand p {
-  margin: 8px 0 0;
-  font-size: 12px;
-  opacity: 0.65;
 }
 
 .footer-links {
