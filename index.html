@@ -4,11 +4,11 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Bro — Zimlets for Zimbra</title>
-  <meta name="description" content="Focused Zimlets for Zimbra 10 Classic. SignBro is available; BackupBro and WhatsBro are in development.">
+  <meta name="description" content="Focused Zimlets for Zimbra 10 Classic. SignBro and SearchBro are available; BackupBro and WhatsBro are in development.">
   <meta name="theme-color" content="#ffffff">
   <meta property="og:type" content="website">
   <meta property="og:title" content="Bro — Zimlets for Zimbra">
-  <meta property="og:description" content="Focused Zimlets for Zimbra 10 Classic. SignBro is available; BackupBro and WhatsBro are in development.">
+  <meta property="og:description" content="Focused Zimlets for Zimbra 10 Classic. SignBro and SearchBro are available; BackupBro and WhatsBro are in development.">
   <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
   <link rel="stylesheet" href="assets/style.css">
 </head>
@@ -35,7 +35,7 @@
           solved properly — no clutter, no dependencies, no surprises.
         </p>
         <div class="hero-meta">
-          <p class="status"><span class="status-dot" aria-hidden="true"></span>01 available · 02 in development</p>
+          <p class="status"><span class="status-dot" aria-hidden="true"></span>02 available · 02 in development</p>
           <div class="hero-actions">
             <a class="btn btn-solid" href="#projects">Browse projects</a>
             <a class="btn btn-ghost" href="https://github.com/Jery47?tab=repositories" target="_blank" rel="noopener">GitHub ↗</a>
@@ -50,6 +50,10 @@
       <div class="project-menu" role="tablist" aria-label="Select a project">
         <button class="project-tab" id="tab-signbro" type="button" role="tab" aria-selected="true" aria-controls="panel-signbro">
           <span class="project-tab-name">SignBro</span>
+          <span class="project-tab-status">Available</span>
+        </button>
+        <button class="project-tab" id="tab-searchbro" type="button" role="tab" aria-selected="false" aria-controls="panel-searchbro" tabindex="-1">
+          <span class="project-tab-name">SearchBro</span>
           <span class="project-tab-status">Available</span>
         </button>
         <button class="project-tab" id="tab-backupbro" type="button" role="tab" aria-selected="false" aria-controls="panel-backupbro" tabindex="-1">
@@ -131,6 +135,81 @@
         </article>
       </div>
 
+      <div class="project-panel" id="panel-searchbro" role="tabpanel" aria-labelledby="tab-searchbro" tabindex="0" hidden>
+        <article class="project">
+          <div class="project-copy">
+            <div class="project-kicker">
+              <span class="tag">Zimbra 10 Classic</span>
+            </div>
+
+            <h2 class="project-name">SearchBro</h2>
+            <p class="project-tagline">Advanced search for Zimbra.</p>
+
+            <p class="project-desc">
+              SearchBro adds a Gmail-style advanced search panel inside the
+              Zimbra Mail search bar. Build a query with fields, filters and
+              autocomplete, then keep typing to see a native live preview of the
+              matching conversations. Prefix matching is handled in the
+              background, so <em>Alic</em> already finds <em>Alice</em>.
+            </p>
+
+            <ul class="features">
+              <li>
+                <span class="feature-index">01</span>
+                <div>
+                  <strong>Advanced search panel</strong>
+                  <p>From, To, Subject, words, size, dates, folders and flags.</p>
+                </div>
+              </li>
+              <li>
+                <span class="feature-index">02</span>
+                <div>
+                  <strong>Live native preview</strong>
+                  <p>Subject, participants, date and attachments while you type.</p>
+                </div>
+              </li>
+              <li>
+                <span class="feature-index">03</span>
+                <div>
+                  <strong>Smart prefix matching</strong>
+                  <p>Invisible wildcards match partial names without showing a star.</p>
+                </div>
+              </li>
+              <li>
+                <span class="feature-index">04</span>
+                <div>
+                  <strong>Show more</strong>
+                  <p>Load five additional conversations on demand.</p>
+                </div>
+              </li>
+              <li>
+                <span class="feature-index">05</span>
+                <div>
+                  <strong>Native Zimbra look</strong>
+                  <p>DwtMenu, input and button classes, with no custom theme.</p>
+                </div>
+              </li>
+            </ul>
+
+            <div class="project-actions">
+              <a class="btn btn-solid" href="https://github.com/Jery47/SearchBro" target="_blank" rel="noopener">Install</a>
+              <a class="btn btn-ghost" href="https://buy.polar.sh/polar_cl_tuKM52FLVeOfCKOKPwBcm02wEomQCF0PvguMr3bFzBu" target="_blank" rel="noopener">Start the 7-day trial ↗</a>
+            </div>
+          </div>
+
+          <div class="project-media-stack">
+            <figure class="project-media">
+              <img src="assets/searchbro-preview.png" alt="SearchBro live search preview under the Zimbra search bar" loading="lazy">
+              <figcaption>SearchBro — live search preview</figcaption>
+            </figure>
+            <figure class="project-media">
+              <img src="assets/searchbro-panel.png" alt="SearchBro advanced search panel in Zimbra Classic" loading="lazy">
+              <figcaption>SearchBro — advanced search panel</figcaption>
+            </figure>
+          </div>
+        </article>
+      </div>
+
       <div class="project-panel" id="panel-backupbro" role="tabpanel" aria-labelledby="tab-backupbro" tabindex="0" hidden>
         <article class="project">
           <div class="project-copy">
@@ -153,7 +232,7 @@
           </div>
 
           <div class="project-media project-media-placeholder" aria-hidden="true">
-            <span class="placeholder-index">02</span>
+            <span class="placeholder-index">03</span>
             <span class="placeholder-label">Coming soon</span>
           </div>
         </article>
@@ -180,7 +259,7 @@
           </div>
 
           <div class="project-media project-media-placeholder" aria-hidden="true">
-            <span class="placeholder-index">03</span>
+            <span class="placeholder-index">04</span>
             <span class="placeholder-label">Coming soon</span>
           </div>
         </article>
